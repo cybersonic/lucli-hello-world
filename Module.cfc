@@ -16,6 +16,11 @@ component {
         writeOutput("Hello, " & name & "! Welcome to the hello-world module." & chr(10));
         return "Module executed successfully";
     }
+
+
+    function version() {
+        return "1.0.0";
+    }
     
     // Add your helper functions here
     
