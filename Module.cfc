@@ -19,7 +19,7 @@ component extends="modules.BaseModule" {
 
 
     function version() {
-        out("1.0.0")
+        out("1.0.1")
         
     }
     
