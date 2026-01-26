@@ -1,4 +1,4 @@
-component {
+component extends="modules.BaseModule" {
     /**
      * hello-world Module
      * 
@@ -19,7 +19,8 @@ component {
 
 
     function version() {
-        return "1.0.1";
+        out("1.0.0")
+        
     }
     
     // Add your helper functions here
